@@ -1,168 +1,131 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Integrated Engineering and Marine Electronics</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RSVP | Marine Electronics &amp; Safety Roadshow 2027 | Multidigital Services Limited</title>
+  <meta name="description" content="RSVP for the Marine Electronics &amp; Safety Roadshow 2027 by Multidigital Services Limited. April 2027, venue to be confirmed.">
+  <meta property="og:title" content="RSVP: Marine Electronics &amp; Safety Roadshow 2027">
+  <meta property="og:description" content="Meet our engineers, see the latest equipment and talk through your fleet's survey, servicing and safety needs. April 2027.">
+  <meta property="og:type" content="website">
   <meta name="theme-color" content="#0B3460">
   <link rel="icon" type="image/png" href="favicon.png">
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
-  <style>
-    :root {
-      --navy: #0B3460;
-      --navy-deep: #072447;
-      --orange: #F58A07;
-      --orange-light: #FFB347;
-      --page: #EAF0F8;
-    }
-
-    * {
-      box-sizing: border-box;
-    }
-
-    body {
-      margin: 0;
-      padding: 0;
-      font-family: "Montserrat", Arial, sans-serif;
-      background-color: var(--page);
-      min-height: 100vh;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-    }
-
-    .container {
-      display: flex;
-      flex-wrap: wrap;
-      background-color: #ffffff;
-      max-width: 1000px;
-      width: 100%;
-      height: 95vh;
-      box-shadow: 0 4px 15px rgba(7, 36, 71, 0.18);
-      border-radius: 10px;
-      overflow: hidden;
-    }
-
-    .flyer {
-      flex: 2;
-      max-height: 100%;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      padding: 10px;
-      overflow: hidden;
-    }
-
-    .flyer img {
-      max-width: 100%;
-      max-height: 100%;
-      object-fit: contain;
-      border-radius: 8px;
-    }
-
-    .cta {
-      flex: 1;
-      background: linear-gradient(170deg, var(--navy) 0%, var(--navy-deep) 100%);
-      padding: 30px 24px;
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-      align-items: center;
-      text-align: center;
-      color: #fff;
-    }
-
-    .cta .confirm {
-      margin: 0 0 8px;
-      font-size: 1.5rem;
-      font-weight: 700;
-      line-height: 1.2;
-    }
-
-    .cta .event {
-      margin: 0;
-      font-size: 0.95rem;
-      font-weight: 600;
-      color: var(--orange-light);
-    }
-
-    .cta .when {
-      margin: 4px 0 0;
-      font-size: 0.9rem;
-    }
-
-    .cta .note {
-      margin: 14px 0 0;
-      font-size: 0.82rem;
-      line-height: 1.55;
-      color: rgba(255, 255, 255, 0.82);
-    }
-
-    .cta hr {
-      width: 56px;
-      border: 0;
-      border-top: 3px solid var(--orange);
-      margin: 26px 0 22px;
-    }
-
-    .cta h2 {
-      margin: 0 0 16px;
-      font-size: 1.1rem;
-      font-weight: 600;
-      color: #fff;
-    }
-
-    .cta a {
-      background-color: var(--orange);
-      color: var(--navy-deep);
-      text-decoration: none;
-      padding: 12px 24px;
-      border-radius: 5px;
-      font-weight: 700;
-      transition: background-color 0.2s;
-    }
-
-    .cta a:hover {
-      background-color: var(--orange-light);
-    }
-
-    .cta a:focus-visible {
-      outline: 3px solid #fff;
-      outline-offset: 3px;
-    }
-
-    @media (max-width: 768px) {
-      body {
-        align-items: flex-start;
-      }
-
-      .container {
-        flex-direction: column;
-        height: auto;
-        border-radius: 0;
-      }
-
-      .cta {
-        order: -1;
-        padding: 26px 20px;
-      }
-    }
-  </style>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="index.css">
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
 </head>
 <body>
-
   <div class="container">
-    <div class="flyer">
-      <img src="mdsl_latest.jpeg" alt="Multidigital Services Limited company flyer" />
-    </div>
-    <div class="cta">
-      <hr>
-      <h2>Want to know us more?</h2>
-      <a href="https://multidigitalng.com/" target="_blank" rel="noopener">Click Here</a>
-    </div>
+
+    <!-- Header (about 600 x 200): follows the roadshow flyer. Edit the date / venue in the pill at the bottom. -->
+    <header class="hero">
+      <div class="hero-sky">
+        <img class="hero-ship" src="ship.jpg" alt="" aria-hidden="true">
+
+        <div class="hero-brand">
+          <img class="hero-logo" src="logo_lockup.png" alt="Multidigital Services Limited">
+          <span class="hero-rule" aria-hidden="true"></span>
+          <p class="hero-motto">Innovative Solutions.<br>Safer Seas.</p>
+        </div>
+
+        <div class="hero-title">
+          <p class="t-small">Marine Electronics &amp; Safety</p>
+          <div class="t-row">
+            <h1 class="t-big">Roadshow</h1>
+            <p class="t-year"><span>2027</span></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-base">
+        <svg class="wave" viewBox="0 0 600 20" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+          <path d="M0 8 C 150 -2, 300 18, 600 4 L600 20 L0 20 Z" fill="#F58A07"/>
+          <path d="M0 13 C 150 3, 300 22, 600 9 L600 20 L0 20 Z" fill="#0B3460"/>
+        </svg>
+        <div class="pill">
+          <div class="pill-item">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>
+            <strong>April 2027</strong>
+          </div>
+          <span class="pill-div" aria-hidden="true"></span>
+          <div class="pill-item">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+            <strong>Venue: <em>To be confirmed</em></strong>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <form id="registrationForm">
+      <div class="heady">
+        <div class="heady-strip"></div>
+        <div class="heady-content">
+          <h2><span class="rsvp-tag">RSVP Today!</span></h2>
+          <p class="heady-note">Confirm your attendance below. We will share the exact date and venue with everyone who RSVPs as soon as they are confirmed.</p>
+        </div>
+      </div>
+
+      <div class="form-card">
+        <fieldset class="choice">
+          <legend>Will you attend? <span class="required">*</span></legend>
+          <div class="choice-grid">
+            <label class="radio-card"><input type="radio" name="attending" value="Yes" required><span>Yes, I will attend</span></label>
+            <label class="radio-card"><input type="radio" name="attending" value="No"><span>Sorry, I can't attend</span></label>
+          </div>
+        </fieldset>
+
+        <div class="grid">
+          <div class="field">
+            <label for="name">Full name <span class="required">*</span></label>
+            <input type="text" name="name" id="name" autocomplete="name" required>
+          </div>
+
+          <div class="field">
+            <label for="company">Company name <span class="required">*</span></label>
+            <input type="text" name="company" id="company" autocomplete="organization" required>
+          </div>
+
+          <div class="field">
+            <label for="title">Job title <span class="required">*</span></label>
+            <input type="text" name="title" id="title" autocomplete="organization-title" required>
+          </div>
+
+          <div class="field">
+            <label for="email">Email <span class="required">*</span></label>
+            <input type="email" name="email" id="email" autocomplete="email" required>
+          </div>
+
+          <div class="field">
+            <label for="phone">Phone / WhatsApp <span class="required">*</span></label>
+            <input type="tel" name="phone" id="phone" autocomplete="tel" required>
+          </div>
+
+          <div class="field">
+            <label for="attendees">Number attending (including you) <span class="required">*</span></label>
+            <input type="number" name="attendees" id="attendees" min="1" max="50" step="1" value="1" inputmode="numeric" required>
+          </div>
+
+          <div class="field full">
+            <label for="linkedin">LinkedIn URL</label>
+            <input type="text" name="linkedin" id="linkedin" placeholder="linkedin.com/in/your-name" inputmode="url" autocomplete="off">
+          </div>
+
+          <div class="field full">
+            <label for="notes">Anything we should know?</label>
+            <textarea name="notes" id="notes" rows="4" placeholder="e.g. questions for our engineers, equipment on your vessels, or topics you'd like covered"></textarea>
+          </div>
+        </div>
+
+        <div class="form-actions">
+          <button type="submit">Send my RSVP</button>
+        </div>
+      </div>
+    </form>
   </div>
 
+  <script src="index.js"></script>
 </body>
 </html>
